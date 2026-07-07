@@ -6,7 +6,7 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class ConfigFileOne {
 
-    @Bean
+    @Bean("beauty")
     CariocaBean beautifulBean() {
         CariocaBean cb = new CariocaBean();
         cb.setSize("Small");
@@ -15,7 +15,7 @@ public class ConfigFileOne {
         return cb;
     }
 
-    @Bean
+    @Bean(name = "geezer")
     CariocaBean oldBean() {
         CariocaBean cb = new CariocaBean();
         cb.setSize("Big");
@@ -24,7 +24,7 @@ public class ConfigFileOne {
         return cb;
     }
 
-    @Bean
+    @Bean(value = "env")
     String environment() {
         return "PRODUCTION";
     }

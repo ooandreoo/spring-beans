@@ -12,11 +12,14 @@ public class BeansFarmingApplication {
 		// @Bean tagged "objects" or methods
 
 		SpringApplication.run(BeansFarmingApplication.class, args);
+
 		var context = new AnnotationConfigApplicationContext(BeansFarmingApplication.class);
 		System.out.println(context.getBean("maxBeansAmount"));
-		System.out.println(context.getBean("environment"));
-		System.out.println(context.getBean("beautifulBean").toString());
-		System.out.println(context.getBean("oldBean").toString());
+		System.out.println(context.getBean("env"));
+		System.out.println(context.getBean("beauty").toString());
+		System.out.println(context.getBean("geezer").toString());
+
+
 	}
 
 }
